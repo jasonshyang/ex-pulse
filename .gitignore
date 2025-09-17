@@ -1,0 +1,7 @@
+/target
+
+config/config.json
+
+.vscode
+.DS_STORE
+.env

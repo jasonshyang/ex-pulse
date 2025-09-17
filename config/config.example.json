@@ -1,0 +1,37 @@
+{
+    "interval": 100,
+    "threads": 8,
+    "storage": {
+        "url": "postgresql://your-db-url",
+        "batch_size": 1024
+    },
+    "adapters": [
+        {
+            "exchange": "binance",
+            "endpoint": "wss://stream.binance.com:9443/ws",
+            "market": "spot",
+            "pair": {
+                "base": "btc",
+                "quote": "usdt"
+            }
+        },
+        {
+            "exchange": "bybit",
+            "endpoint": "wss://stream.bybit.com/v5/public/spot",
+            "market": "spot",
+            "pair": {
+                "base": "btc",
+                "quote": "usdt"
+            }
+        },
+        {
+            "exchange": "bybit",
+            "endpoint": "wss://stream.bybit.com/v5/public/linear",
+            "market": "perpetual",
+            "pair": {
+                "base": "btc",
+                "quote": "usdt"
+            }
+        }
+    ]
+}

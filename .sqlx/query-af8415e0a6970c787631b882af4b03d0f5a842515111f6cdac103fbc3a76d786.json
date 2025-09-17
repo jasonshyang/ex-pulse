@@ -1,0 +1,79 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            INSERT INTO books (\n                base_asset, quote_asset, exchange,\n                market, best_bid, best_ask,\n                best_bid_size, best_ask_size, ts\n            )\n            VALUES (\n                $1::asset_type, $2::asset_type, $3::exchange_type,\n                $4::market_type, $5, $6,\n                $7, $8, $9\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        {
+          "Custom": {
+            "name": "asset_type",
+            "kind": {
+              "Enum": [
+                "USD",
+                "BTC",
+                "ETH",
+                "SOL",
+                "USDT",
+                "USDC",
+                "DOGE",
+                "HYPE"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "asset_type",
+            "kind": {
+              "Enum": [
+                "USD",
+                "BTC",
+                "ETH",
+                "SOL",
+                "USDT",
+                "USDC",
+                "DOGE",
+                "HYPE"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "exchange_type",
+            "kind": {
+              "Enum": [
+                "Binance",
+                "Bybit",
+                "Coinbase",
+                "Backpack",
+                "Hyperliquid",
+                "Kraken",
+                "Drift"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "market_type",
+            "kind": {
+              "Enum": [
+                "Spot",
+                "Perpetual"
+              ]
+            }
+          }
+        },
+        "Numeric",
+        "Numeric",
+        "Numeric",
+        "Numeric",
+        "Int8"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "af8415e0a6970c787631b882af4b03d0f5a842515111f6cdac103fbc3a76d786"
+}

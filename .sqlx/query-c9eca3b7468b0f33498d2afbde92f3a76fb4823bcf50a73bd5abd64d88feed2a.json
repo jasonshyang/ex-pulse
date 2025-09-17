@@ -1,0 +1,88 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            INSERT INTO trades (\n                base_asset, quote_asset, exchange,\n                market, price, size, side, ts\n            )\n            VALUES (\n                $1::asset_type, $2::asset_type, $3::exchange_type,\n                $4::market_type, $5, $6, $7::side_type, $8\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        {
+          "Custom": {
+            "name": "asset_type",
+            "kind": {
+              "Enum": [
+                "USD",
+                "BTC",
+                "ETH",
+                "SOL",
+                "USDT",
+                "USDC",
+                "DOGE",
+                "HYPE"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "asset_type",
+            "kind": {
+              "Enum": [
+                "USD",
+                "BTC",
+                "ETH",
+                "SOL",
+                "USDT",
+                "USDC",
+                "DOGE",
+                "HYPE"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "exchange_type",
+            "kind": {
+              "Enum": [
+                "Binance",
+                "Bybit",
+                "Coinbase",
+                "Backpack",
+                "Hyperliquid",
+                "Kraken",
+                "Drift"
+              ]
+            }
+          }
+        },
+        {
+          "Custom": {
+            "name": "market_type",
+            "kind": {
+              "Enum": [
+                "Spot",
+                "Perpetual"
+              ]
+            }
+          }
+        },
+        "Numeric",
+        "Numeric",
+        {
+          "Custom": {
+            "name": "side_type",
+            "kind": {
+              "Enum": [
+                "Buy",
+                "Sell"
+              ]
+            }
+          }
+        },
+        "Int8"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "c9eca3b7468b0f33498d2afbde92f3a76fb4823bcf50a73bd5abd64d88feed2a"
+}
